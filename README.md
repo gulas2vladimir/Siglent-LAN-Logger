@@ -4,6 +4,17 @@ Siglent LAN Logger 1.1 for macOS
 LAN (Local Area Network) is a local computer network. This program
 communicates with a Siglent SDS1104X-E oscilloscope over Ethernet.
 
+Screenshots
+-----------
+
+Live logging in demo mode, with a simulated dropout on CH2:
+
+![Logger window in demo mode](docs/screenshots/logger-demo.png)
+
+The same recording in the analysis viewer:
+
+![Recording analysis window](docs/screenshots/analysis-demo.png)
+
 Getting started
 ---------------
 
